@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Pictures</title>
+    <link rel="stylesheet" href="favo.css"> 
+</head>
+<img src="back.png" height="50px" width="50px" style="margin-left: 100px;" onclick="goBack()" >
+<body>
+   
+    <h1 style="color: white;">College memories: Acquaintance Party 🎉, ROTC Day 💪, Academic Champion! 🏆,  BaIOT's 🤓, Face of the Freshies 👑, and Cebu & Bohol adventures ✈️. </h1>
+    
+        
+    <div id="art-exhibit">
+        <div class="art-container">
+            <div id="artwork-1" class="artwork" style="background-image: url('favorite1.jpg');">
+                <div class="grey"><span class="boldy">Unveiling beauty, owning the moment, striking pose.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-1" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-1" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-2" class="artwork" style="background-image: url('favorite3.jpg');">
+                <div class="grey"><span class="boldy">Unwinding at South Cafe: Argao's best-kept secret.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-2" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-2" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-3" class="artwork" style="background-image: url('favorite4.jpg');">
+                <div class="grey"><span class="boldy">Discovering hidden gems in IT Park. So much to see!</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-3" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-3" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-4" class="artwork" style="background-image: url('favorite5.jpg');">
+                <div class="grey"><span class="boldy">A little selfie to set the tone for a good day.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-4" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-4" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-5" class="artwork" style="background-image: url('favorite6.jpg');">
+                <div class="grey"><span class="boldy">Honored to be hosting the prestigious Ms. Biots 2024.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-5" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-5" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-6" class="artwork" style="background-image: url('favorite7.jpg');">
+                <div class="grey"><span class="boldy">Stepping out in style with my favorite red bag.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-6" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-6" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-7" class="artwork" style="background-image: url('favorite8.jpg');">
+                <div class="grey"><span class="boldy">Feeling like royalty with my Bulgari Serpenti.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-7" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-7" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-8" class="artwork" style="background-image: url('favorite9.jpg');">
+                <div class="grey"><span class="boldy">Serving looks at the Acquaintance Party 2024. </div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-8" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-8" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-9" class="artwork" style="background-image: url('favorite10.jpg');">
+                <div class="grey"><span class="boldy">Soaking up the Bohol magic, one step at a time.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-9" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-9" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-10" class="artwork" style="background-image: url('favorite11.jpg');">
+                <div class="grey"><span class="boldy">Guess which famous US landmark I found in Bohol? 🤔</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-10" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-10" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-11" class="artwork" style="background-image: url('favorite12.jpg');">
+                <div class="grey"><span class="boldy">Queen status: Activated. Keep slaying! ✨</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-11" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-11" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-12" class="artwork" style="background-image: url('favorite13.jpg');">
+                <div class="grey"><span class="boldy">Who knew the Merlion was on vacation in Bohol?</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-12" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-12" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-13" class="artwork" style="background-image: url('favorite14.jpg');">
+                <div class="grey"><span class="boldy">This is my face card, and it's all about self-confidence.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-13" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-13" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-14" class="artwork" style="background-image: url('favorite15.jpg');">
+                <div class="grey"><span class="boldy">Academic Champion! 🏆 Hard work pays off.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-14" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-14" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-15" class="artwork" style="background-image: url('favorite16.jpg');">
+                <div class="grey"><span class="boldy">Cadet training: Shyness is not in my vocabulary anymore!</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-15" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-15" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-16" class="artwork" style="background-image: url('favorite17.jpg');">
+                <div class="grey"><span class="boldy">Visiting the historic Magellan's Cross in Cebu.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-16" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-16" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-17" class="artwork" style="background-image: url('favorite18.jpg');">
+                <div class="grey"><span class="boldy">Found my muse in the grand staircase of the National Museum.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-17" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-17" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-18" class="artwork" style="background-image: url('favorite19.jpg');">
+                <div class="grey"><span class="boldy">A quick stop outside the National Museum.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-18" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-18" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-19" class="artwork" style="background-image: url('favorite20.jpg');">
+                <div class="grey"><span class="boldy">Climbing the stairs at Port San Pedro, taking in the views.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-19" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-19" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-20" class="artwork" style="background-image: url('favorite21.jpg');">
+                <div class="grey"><span class="boldy">Freshie status: Activated! Let's make this year amazing.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-20" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-20" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-21" class="artwork" style="background-image: url('favorite22.jpg');">
+                <div class="grey"><span class="boldy">Feeling beautiful in these purple beauties. 💜</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-21" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-21" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-22" class="artwork" style="background-image: url('favorite23.jpg');">
+                <div class="grey"><span class="boldy">Loving this unique butterfly bra design. So pretty!</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-22" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-22" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-23" class="artwork" style="background-image: url('favorite24.jpg');">
+                <div class="grey"><span class="boldy">Blue is my fave, but this color? It totally slayed me! 😍</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-23" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-23" class="comments-list"></ul>
+        </div>
+
+        <div class="art-container">
+            <div id="artwork-24" class="artwork" style="background-image: url('favorite25.jpg');">
+                <div class="grey"><span class="boldy">Channeling my inner Taylor Swift with this outfit.</div>
+                <div class="heart-container">
+                    <div class="heart1" onclick="toggleLike(this)"><img src="heart.png" class="tosmall"></div>
+                    <div class="heart2" onclick="toggleHeart(this)"><img src="like1.png" class="tosmall"></div>
+                </div>
+            </div>
+            <div class="comment-box">
+                <input type="text" class="comment-input" data-artwork-id="artwork-24" placeholder="Add a comment...">
+                <button onclick="addComment(this)">Post</button>
+            </div>
+            <ul id="comments-list-24" class="comments-list"></ul>
+        </div>
+
+</div>
+
+    <script>
+        function goBack() {
+            window.location.href = "index.html";
+        }
+        
+        function addComment(button) {
+    let commentInput = button.previousElementSibling; 
+    let commentText = commentInput.value.trim();
+    if (commentText === "") return;
+
+    let artworkId = commentInput.dataset.artworkId;
+    let commentsList = document.getElementById(comments-list-${artworkId.split('-')[1]});
+
+    let newCommentItem = document.createElement('li');
+    newCommentItem.textContent = commentText;
+    commentsList.appendChild(newCommentItem);
+
+    commentInput.value = ""; // Clear input after posting
+}
+
+
+function toggleLike(element) {
+    if (element.style.backgroundColor === "red") {
+        element.style.backgroundColor = "#EEF1F2"; // Revert to original background color
+    } else {
+        element.style.backgroundColor = "red"; // Change to red
+    }
+}
+
+function toggleHeart(element) {
+    if (element.style.backgroundColor === "blue") {
+        element.style.backgroundColor = "#EEF1F2"; // Revert to original background color
+    } else {
+        element.style.backgroundColor = "blue"; // Change to red
+    }
+}
+    </script>
+</body>
+</html>
